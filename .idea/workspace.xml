@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bd6ec0ca-81bf-4945-b5fe-9e695fdb1924" name="Changes" comment="آخرین کامیت&#10;تموم شد مبارک خیلیا">
+      <change beforePath="$PROJECT_DIR$/classified-ad-backend/src/main/java/ir/aut/ce/ap/classified_ad_backend/dto/response/AdSummaryResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/classified-ad-backend/src/main/java/ir/aut/ce/ap/classified_ad_backend/dto/response/AdSummaryResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classified-ad-backend/src/main/java/ir/aut/ce/ap/classified_ad_backend/service/RatingServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/classified-ad-backend/src/main/java/ir/aut/ce/ap/classified_ad_backend/service/RatingServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classified-ad-backend/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/classified-ad-backend/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classified-ad-frontend/src/main/java/ir/aut/ce/ap/frontend/controller/MainController.java" beforeDir="false" afterPath="$PROJECT_DIR$/classified-ad-frontend/src/main/java/ir/aut/ce/ap/frontend/controller/MainController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classified-ad-frontend/src/main/java/ir/aut/ce/ap/frontend/model/Advertisement.java" beforeDir="false" afterPath="$PROJECT_DIR$/classified-ad-frontend/src/main/java/ir/aut/ce/ap/frontend/model/Advertisement.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4195974432716433E-8" />
+      <entry key="MS500" value="0.042650737646101215" />
+      <entry key="S2" value="1.6141175460961434" />
+      <entry key="S5" value="5.573376838458831" />
+      <entry key="S10" value="10.29794336091793" />
+      <entry key="S30" value="19.221442665856973" />
+      <entry key="S60" value="26.993208019106522" />
+      <entry key="M2" value="37.847981828691026" />
+      <entry key="M5" value="54.58980208726642" />
+      <entry key="M10" value="69.58724172234665" />
+      <entry key="M15" value="78.94258595733507" />
+      <entry key="M30" value="96.30760680008639" />
+      <entry key="H1" value="115.83412046033982" />
+      <entry key="H2" value="134.61972041538738" />
+      <entry key="H4" value="148.97734987944077" />
+      <entry key="D1" value="165.15427644115348" />
+      <entry key="W1" value="168.43625465169396" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.000000000000031" />
+      <entry key="M5" value="1.0000039601542963" />
+      <entry key="M10" value="1.0020360849403924" />
+      <entry key="M15" value="1.017445116075116" />
+      <entry key="M30" value="1.1827910647378932" />
+      <entry key="H1" value="1.6923298554235284" />
+      <entry key="H2" value="2.417326512638888" />
+      <entry key="H4" value="3.05373301092919" />
+      <entry key="D1" value="3.814852805810204" />
+      <entry key="W1" value="3.972784021965761" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.7609864328592515E-8" />
+      <entry key="MS500" value="0.0691315812530343" />
+      <entry key="S2" value="2.015654633076402" />
+      <entry key="S5" value="6.265508144014763" />
+      <entry key="S10" value="11.126680975644058" />
+      <entry key="S30" value="20.15160368800088" />
+      <entry key="S60" value="27.953005059004337" />
+      <entry key="M2" value="38.8254699867489" />
+      <entry key="M5" value="55.579609502855256" />
+      <entry key="M10" value="70.58357867544619" />
+      <entry key="M15" value="79.95590618598014" />
+      <entry key="M30" value="97.4877401206467" />
+      <entry key="H1" value="117.524522110524" />
+      <entry key="H2" value="137.03572809073765" />
+      <entry key="H4" value="152.03027980399983" />
+      <entry key="D1" value="168.96896791266013" />
+      <entry key="W1" value="172.4090148250614" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3GuyAeEkKb7yldzplhVhjKMicrJ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.AdvertisementServiceImplTest.approveAd_Success.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AdvertisementServiceImplTest.deleteAd_NonOwnerNonAdmin_ThrowsException.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AdvertisementServiceImplTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ClassifiedAdBackendApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.classified-ad-frontend [org.openjfx:javafx-maven-plugin:0.0.8:run].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ClassifiedAdBackendApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RunManager" selected="Spring Boot.ClassifiedAdBackendApplication">
+    <configuration name="AdvertisementServiceImplTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="classified-ad-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ir.aut.ce.ap.classified_ad_backend.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="ir.aut.ce.ap.classified_ad_backend.service" />
+      <option name="MAIN_CLASS_NAME" value="ir.aut.ce.ap.classified_ad_backend.service.AdvertisementServiceImplTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AdvertisementServiceImplTest.approveAd_Success" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="classified-ad-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ir.aut.ce.ap.classified_ad_backend.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="ir.aut.ce.ap.classified_ad_backend.service" />
+      <option name="MAIN_CLASS_NAME" value="ir.aut.ce.ap.classified_ad_backend.service.AdvertisementServiceImplTest" />
+      <option name="METHOD_NAME" value="approveAd_Success" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AdvertisementServiceImplTest.deleteAd_NonOwnerNonAdmin_ThrowsException" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="classified-ad-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ir.aut.ce.ap.classified_ad_backend.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="ir.aut.ce.ap.classified_ad_backend.service" />
+      <option name="MAIN_CLASS_NAME" value="ir.aut.ce.ap.classified_ad_backend.service.AdvertisementServiceImplTest" />
+      <option name="METHOD_NAME" value="deleteAd_NonOwnerNonAdmin_ThrowsException" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ClassifiedAdBackendApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="classified-ad-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ir.aut.ce.ap.classified_ad_backend.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="ir.aut.ce.ap.classified_ad_backend" />
+      <option name="MAIN_CLASS_NAME" value="ir.aut.ce.ap.classified_ad_backend.ClassifiedAdBackendApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ClassifiedAdBackendApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="classified-ad-backend" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="ir.aut.ce.ap.classified_ad_backend.ClassifiedAdBackendApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ir.aut.ce.ap.classified_ad_backend.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.ClassifiedAdBackendApplication" />
+        <item itemvalue="JUnit.AdvertisementServiceImplTest.approveAd_Success" />
+        <item itemvalue="JUnit.AdvertisementServiceImplTest" />
+        <item itemvalue="JUnit.AdvertisementServiceImplTest.deleteAd_NonOwnerNonAdmin_ThrowsException" />
+        <item itemvalue="JUnit.ClassifiedAdBackendApplicationTests" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bd6ec0ca-81bf-4945-b5fe-9e695fdb1924" name="Changes" comment="" />
+      <created>1784835609688</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784835609688</updated>
+      <workItem from="1784835612096" duration="13502000" />
+      <workItem from="1784872623520" duration="5364000" />
+      <workItem from="1784929248870" duration="1285000" />
+    </task>
+    <task id="LOCAL-00001" summary="feat: add the blocked user dont do anything">
+      <option name="closed" value="true" />
+      <created>1784839382585</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1784839382586</updated>
+    </task>
+    <task id="LOCAL-00002" summary="feat: add new error message">
+      <option name="closed" value="true" />
+      <created>1784839825727</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1784839825727</updated>
+    </task>
+    <task id="LOCAL-00003" summary="feat: add new feature for sent and seen a message in conversation">
+      <option name="closed" value="true" />
+      <created>1784844431108</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1784844431108</updated>
+    </task>
+    <task id="LOCAL-00004" summary="feat: add new feature for Advertisement">
+      <option name="closed" value="true" />
+      <created>1784845458572</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1784845458572</updated>
+    </task>
+    <task id="LOCAL-00005" summary="feat: add Junit for the backend">
+      <option name="closed" value="true" />
+      <created>1784846249879</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1784846249879</updated>
+    </task>
+    <task id="LOCAL-00006" summary="feat: add javadoc for config package">
+      <option name="closed" value="true" />
+      <created>1784846771248</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1784846771248</updated>
+    </task>
+    <task id="LOCAL-00007" summary="feat: add javadoc for config package">
+      <option name="closed" value="true" />
+      <created>1784846969828</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1784846969828</updated>
+    </task>
+    <task id="LOCAL-00008" summary="feat: add javadoc for controller package">
+      <option name="closed" value="true" />
+      <created>1784847045083</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1784847045083</updated>
+    </task>
+    <task id="LOCAL-00009" summary="feat: add javadoc for controller package">
+      <option name="closed" value="true" />
+      <created>1784847175956</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1784847175956</updated>
+    </task>
+    <task id="LOCAL-00010" summary="feat: add javadoc for controller package">
+      <option name="closed" value="true" />
+      <created>1784847308682</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1784847308682</updated>
+    </task>
+    <task id="LOCAL-00011" summary="feat: add javadoc for exception package">
+      <option name="closed" value="true" />
+      <created>1784847410435</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1784847410435</updated>
+    </task>
+    <task id="LOCAL-00012" summary="feat: add javadoc for util package">
+      <option name="closed" value="true" />
+      <created>1784847532687</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1784847532687</updated>
+    </task>
+    <task id="LOCAL-00013" summary="feat: add javadoc for util package">
+      <option name="closed" value="true" />
+      <created>1784847542959</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1784847542959</updated>
+    </task>
+    <task id="LOCAL-00014" summary="feat: add screenshots for readme.md">
+      <option name="closed" value="true" />
+      <created>1784850774285</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1784850774285</updated>
+    </task>
+    <task id="LOCAL-00015" summary="آخرین کامیت&#10;تموم شد مبارک خیلیا">
+      <option name="closed" value="true" />
+      <created>1784850834375</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1784850834375</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: add the blocked user dont do anything" />
+    <MESSAGE value="feat: add new error message" />
+    <MESSAGE value="feat: add new feature for sent and seen a message in conversation" />
+    <MESSAGE value="feat: add new feature for Advertisement" />
+    <MESSAGE value="feat: add Junit for the backend" />
+    <MESSAGE value="feat: add javadoc for config package" />
+    <MESSAGE value="feat: add javadoc for controller package" />
+    <MESSAGE value="feat: add javadoc for exception package" />
+    <MESSAGE value="feat: add javadoc for util package" />
+    <MESSAGE value="feat: add screenshots for readme.md" />
+    <MESSAGE value="آخرین کامیت&#10;تموم شد مبارک خیلیا" />
+    <option name="LAST_COMMIT_MESSAGE" value="آخرین کامیت&#10;تموم شد مبارک خیلیا" />
+  </component>
+</project>

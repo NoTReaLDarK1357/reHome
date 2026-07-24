@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane fx:id="adminRoot"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ir.aut.ce.ap.frontend.controller.AdminPanelController"
+            stylesheets="@styles.css"
+            styleClass="main-root"
+            prefWidth="1100" prefHeight="700">
+
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="Admin Panel" styleClass="welcome-label"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="← Back" styleClass="btn-ghost" onAction="#onBackClicked"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TabPane fx:id="adminTabPane" tabClosingPolicy="UNAVAILABLE" styleClass="admin-tab-pane">
+            <Tab text="Pending Ads">
+                <ListView fx:id="pendingAdsListView" styleClass="ad-list-view"/>
+            </Tab>
+            <Tab text="Users">
+                <ListView fx:id="usersListView" styleClass="ad-list-view"/>
+            </Tab>
+            <Tab text="All Ads">
+                <ListView fx:id="allAdsListView" styleClass="ad-list-view"/>
+            </Tab>
+
+            <Tab fx:id="dashboardTab" text="Dashboard">
+                <ScrollPane fitToWidth="true" fitToHeight="true" style="-fx-background-color: transparent; -fx-background-insets: 0;">
+                    <VBox spacing="20" alignment="TOP_CENTER" style="-fx-background-color: transparent; -fx-padding: 24;">
+                        <Label text="Statistics Overview" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white; -fx-padding: 0 0 10 0;"/>
+                        <GridPane fx:id="statsGrid" hgap="20" vgap="20" alignment="CENTER" style="-fx-background-color: transparent;">
+                            <columnConstraints>
+                                <ColumnConstraints halignment="CENTER" hgrow="ALWAYS"/>
+                                <ColumnConstraints halignment="CENTER" hgrow="ALWAYS"/>
+                            </columnConstraints>
+                        </GridPane>
+                    </VBox>
+                </ScrollPane>
+            </Tab>
+        </TabPane>
+    </center>
+
+</BorderPane>
