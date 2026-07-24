@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:id="searchRoot"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ir.aut.ce.ap.frontend.controller.SearchController"
+            stylesheets="@styles.css"
+            styleClass="main-root"
+            maxHeight="Infinity" maxWidth="Infinity">
+
+    <top>
+        <HBox styleClass="top-bar" alignment="CENTER_LEFT" spacing="16">
+            <Label text="⌕  Search &amp; Filter Ads" styleClass="app-logo"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="← Back" styleClass="btn-ghost" onAction="#onBackClicked"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="search-page-scroll">
+            <VBox spacing="20" styleClass="search-page-content">
+                <padding><Insets top="24" right="30" bottom="30" left="30"/></padding>
+
+                <VBox spacing="16" styleClass="horizontal-filter-card">
+                    <HBox alignment="CENTER_LEFT">
+                        <VBox spacing="3">
+                            <Label text="Find your next treasure" styleClass="filter-card-title"/>
+                            <Label text="Narrow down listings with the filters below." styleClass="filter-card-subtitle"/>
+                        </VBox>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button text="Clear Filters" styleClass="clear-filters-link" onAction="#onClearFiltersClicked"/>
+                    </HBox>
+
+                    <GridPane hgap="14" vgap="7" styleClass="filter-grid">
+                        <columnConstraints>
+                            <ColumnConstraints percentWidth="20" hgrow="ALWAYS"/>
+                            <ColumnConstraints percentWidth="20" hgrow="ALWAYS"/>
+                            <ColumnConstraints percentWidth="20" hgrow="ALWAYS"/>
+                            <ColumnConstraints percentWidth="20" hgrow="ALWAYS"/>
+                            <ColumnConstraints percentWidth="20" hgrow="ALWAYS"/>
+                        </columnConstraints>
+
+                        <Label text="City" styleClass="filter-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                        <Label text="Category" styleClass="filter-label" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                        <Label text="Subcategory" styleClass="filter-label" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+                        <Label text="Minimum Price" styleClass="filter-label" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+                        <Label text="Maximum Price" styleClass="filter-label" GridPane.columnIndex="4" GridPane.rowIndex="0"/>
+
+                        <ComboBox fx:id="cityComboBox" promptText="All Cities" maxWidth="Infinity" styleClass="category-combo" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                        <ComboBox fx:id="categoryComboBox" promptText="All Categories" maxWidth="Infinity" styleClass="category-combo" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                        <ComboBox fx:id="subcategoryComboBox" promptText="All Subcategories" maxWidth="Infinity" styleClass="category-combo" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+                        <TextField fx:id="minPriceField" promptText="Min" maxWidth="Infinity" styleClass="price-input" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+                        <TextField fx:id="maxPriceField" promptText="Max" maxWidth="Infinity" styleClass="price-input" GridPane.columnIndex="4" GridPane.rowIndex="1"/>
+
+                        <Label text="Ad Title" styleClass="filter-label" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                        <Label text="Description" styleClass="filter-label" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+
+                        <TextField fx:id="titleField" promptText="Search by title..." maxWidth="Infinity" styleClass="search-field" GridPane.columnIndex="0" GridPane.rowIndex="3" GridPane.columnSpan="2"/>
+                        <TextField fx:id="descriptionField" promptText="Search by description..." maxWidth="Infinity" styleClass="search-field" GridPane.columnIndex="2" GridPane.rowIndex="3" GridPane.columnSpan="2"/>
+                        <Button text="Apply Filters" onAction="#onApplyFiltersClicked" styleClass="btn-primary" maxWidth="Infinity" GridPane.columnIndex="4" GridPane.rowIndex="3"/>
+                    </GridPane>
+                </VBox>
+
+                <HBox alignment="CENTER_LEFT" styleClass="search-results-header">
+                    <VBox spacing="3">
+                        <Label text="Search Results" styleClass="results-header"/>
+                        <Label text="Browse available pre-owned finds." styleClass="results-subtitle"/>
+                    </VBox>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label fx:id="resultsCountLabel" styleClass="results-count" text="0 ads"/>
+                </HBox>
+
+                <FlowPane fx:id="resultsFlowPane" hgap="18" vgap="18" styleClass="search-ad-grid"/>
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>
